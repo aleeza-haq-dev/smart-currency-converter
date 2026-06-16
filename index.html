@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-box">
+    <h1>Smart Currency Converter</h1>
+    <p class="subtitle">Convert currencies using live exchange rates</p>
+
+    <div class="card">
+        <label>Amount</label>
+        <input type="number" id="amount" placeholder="Enter amount">
+
+        <div class="row">
+            <div>
+                <label>From</label>
+                <div class="select-with-flag">
+                    <img id="fromFlag" src="https://flagcdn.com/w40/us.png">
+                    <select id="fromCurrency" onchange="updateFlags()">
+                        <option value="USD">USD - US Dollar</option>
+                        <option value="PKR">PKR - Rupee</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="GBP">GBP - British Pound</option>
+                        <option value="INR">INR - Indian Rupee</option>
+                        <option value="AED">AED - UAE Dirham</option>
+                        <option value="SAR">SAR - Saudi Riyal</option>
+                    </select>
+                </div>
+            </div>
+
+            <button class="swap-btn" onclick="swapCurrency()">⇄</button>
+
+            <div>
+                <label>To</label>
+                <div class="select-with-flag">
+                    <img id="toFlag" src="https://flagcdn.com/w40/pk.png">
+                    <select id="toCurrency" onchange="updateFlags()">
+                        <option value="PKR">PKR - Rupee</option>
+                        <option value="USD">USD - US Dollar</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="GBP">GBP - British Pound</option>
+                        <option value="INR">INR - Indian Rupee</option>
+                        <option value="AED">AED - UAE Dirham</option>
+                        <option value="SAR">SAR - Saudi Riyal</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <button class="convert-btn" onclick="convertCurrency()">Convert Now</button>
+
+        <div id="result">Result will appear here</div>
+        <p id="updateTime"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-box {
+    width: 560px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+    color: #dcdcdc;
+}
+
+.card {
+    background: white;
+    color: #222;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.row {
+    display: flex;
+    align-items: end;
+    gap: 10px;
+}
+
+.row div {
+    flex: 1;
+}
+
+.select-with-flag {
+    position: relative;
+    width: 100%;
+}
+
+.select-with-flag img {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 18px;
+    border-radius: 3px;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.select-with-flag select {
+    width: 100%;
+    padding-left: 45px;
+    background-color: white;
+}
+
+.swap-btn {
+    width: 45px;
+    height: 43px;
+    border: none;
+    border-radius: 50%;
+    background-color: #203a43;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    margin-bottom: 2px;
+}
+
+.convert-btn {
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0f766e;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.convert-btn:hover {
+    background-color: #115e59;
+}
+
+#result {
+    margin-top: 22px;
+    padding: 15px;
+    background-color: #eefdfb;
+    color: #0f766e;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight:bold;
+}
+#updateTime {
+    margin-top: 10px;
+    font-size: 13px;
+    color:#666;
+}
+.select-with-flag select {
+    font-size: 14px;
+    padding-left: 42px;
+    padding-right: 5px;
+}
+
+.row {
+    gap: 15px;
+}
+
+.swap-btn {
+    min-width: 45px;
+}
